@@ -1,0 +1,14 @@
+{
+  "name": "community/farsiforms",
+  "description": "A lightweight Persian RTL questionnaire toolkit for PHP",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "FarsiForms\\\\": "src/"
+    }
+  }
+}
